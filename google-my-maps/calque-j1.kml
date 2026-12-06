@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>J1 · Lun 14 — Westminster &amp; West End</name>
+  <description>Carnet de voyage — Londres en famille, 14–16 décembre 2026. Photos : Wikimedia Commons (licences CC).</description>
+  <Style id="style-j1">
+    <IconStyle><color>ff1d1d7f</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+    <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Folder>
+    <name>J1 · Lun 14 — Westminster &amp; West End</name>
+    <Placemark>
+      <name>St Pancras International</name>
+      <description><![CDATA[<b>J1 · 09h00</b> — Arrivée St Pancras → dépôt valises au Mentone Hotel<br>Train à 08h57. Hôtel à 10–15 min à pied. Valises en consigne, on repart léger.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=St%20Pancras%20International%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j1</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/St_Pancras_Railway_Station_2012-06-23.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1263,51.532,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Arrêt Tavistock Square (bus 91)</name>
+      <description><![CDATA[<b>J1 · 09h45</b> — Bus 91 vers Trafalgar, direction Buckingham<br>Arrêt Tavistock Square → Whitehall / Trafalgar Square. Poussette dans l’espace dédié, au milieu du bus.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Tavistock%20Square%2C%20London%20WC1H">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j1</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Tavistock_Square_Gardens%2C_Bloomsbury_-_geograph.org.uk_-_5212603.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1286,51.5246,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Trafalgar Square</name>
+      <description><![CDATA[<b>J1 · 09h45</b> — Bus 91 vers Trafalgar, direction Buckingham<br>Arrêt Tavistock Square → Whitehall / Trafalgar Square. Poussette dans l’espace dédié, au milieu du bus.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Trafalgar%20Square%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j1</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20the%20fountains%20and%20Nelson's%20Column%2C%20Trafalgar%20Square%20-%20geograph.org.uk%20-%202253423.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1281,51.508,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Buckingham Palace</name>
+      <description><![CDATA[<b>J1 · 10h45</b> — Buckingham Palace &amp; St James’s Park → Big Ben<br>Si trop de foule à Buckingham, on n’attend pas. Écureuils et pélicans au bord du lac : bon moment pour la sieste poussette.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Buckingham%20Palace%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j1</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Buckingham_Palace_London_Morning_2020_01_(cropped).jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1419,51.5014,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>St James’s Park</name>
+      <description><![CDATA[<b>J1 · 10h45</b> — Buckingham Palace &amp; St James’s Park → Big Ben<br>Si trop de foule à Buckingham, on n’attend pas. Écureuils et pélicans au bord du lac : bon moment pour la sieste poussette.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=St%20James&#39;s%20Park%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j1</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/St%20James's%20Park%20Lake%20%E2%80%93%20East%20from%20the%20Blue%20Bridge%20-%202012-10-06.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1348,51.5025,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Big Ben / Westminster</name>
+      <description><![CDATA[<b>J1 · 10h45</b> — Buckingham Palace &amp; St James’s Park → Big Ben<br>Si trop de foule à Buckingham, on n’attend pas. Écureuils et pélicans au bord du lac : bon moment pour la sieste poussette.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Big%20Ben%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j1</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Palace%20of%20Westminster%2C%20London%20-%20Feb%202007.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1246,51.5007,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Southbank Winter Market</name>
+      <description><![CDATA[<b>J1 · 12h30</b> — Déjeuner au Southbank Winter Market<br>Chalets en plein air. S’il fait froid, repli au Royal Festival Hall : chauffé, toilettes, ascenseurs.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Southbank%20Centre%20Winter%20Market%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j1</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Southbank_Centre_aerial_photo.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1177,51.5061,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Waterloo Bridge</name>
+      <description><![CDATA[<b>J1 · 14h15</b> — Waterloo Bridge → Covent Garden<br>Belle vue sur la Tamise depuis le pont. À Covent Garden : grand sapin et artistes de rue.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Waterloo%20Bridge%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j1</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Waterloo%20Bridge%20and%20London%20Skyline%20-%20geograph.org.uk%20-%20999549.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1171,51.5085,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Covent Garden</name>
+      <description><![CDATA[<b>J1 · 14h15</b> — Waterloo Bridge → Covent Garden<br>Belle vue sur la Tamise depuis le pont. À Covent Garden : grand sapin et artistes de rue.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Covent%20Garden%20Market%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j1</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Covent_Garden_Interior_May_2006_crop.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1227,51.512,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Neal’s Yard</name>
+      <description><![CDATA[<b>J1 · 15h30</b> — Neal’s Yard, Seven Dials Market, Outernet<br>Photos ados à Neal’s Yard (ruelle étroite : ancre à l’entrée). Seven Dials Market pour le goûter et les toilettes, au chaud.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Neal&#39;s%20Yard%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j1</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Neal's_Yard_20130408_034.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1262,51.5145,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Seven Dials Market (KERB)</name>
+      <description><![CDATA[<b>J1 · 15h30</b> — Neal’s Yard, Seven Dials Market, Outernet<br>Photos ados à Neal’s Yard (ruelle étroite : ancre à l’entrée). Seven Dials Market pour le goûter et les toilettes, au chaud.<br><b>J1 · 18h15</b> — Dîner tôt, puis retour à l’hôtel<br>Bus 91 depuis Covent Garden ou bus 24 jusqu’à Warren Street.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Seven%20Dials%20Market%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j1</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Seven%20Dials%20Sundial%20-%20geograph.org.uk%20-%206363472.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1263,51.5137,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Outernet</name>
+      <description><![CDATA[<b>J1 · 15h30</b> — Neal’s Yard, Seven Dials Market, Outernet<br>Photos ados à Neal’s Yard (ruelle étroite : ancre à l’entrée). Seven Dials Market pour le goûter et les toilettes, au chaud.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Outernet%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j1</styleUrl>
+      <Point><coordinates>-0.1302,51.5162,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Chinatown</name>
+      <description><![CDATA[<b>J1 · 16h45</b> — Illuminations : Chinatown, Piccadilly, Regent Street, Carnaby<br>Les anges de Regent Street s’allument à la tombée de la nuit. Trottoirs bondés : poussette devant, un adulte derrière.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Gerrard%20Street%2C%20Chinatown%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j1</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Chinatown%2C%20London%20-%20Gerrard%20Street%20(4042214075).jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1314,51.5114,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Piccadilly Circus</name>
+      <description><![CDATA[<b>J1 · 16h45</b> — Illuminations : Chinatown, Piccadilly, Regent Street, Carnaby<br>Les anges de Regent Street s’allument à la tombée de la nuit. Trottoirs bondés : poussette devant, un adulte derrière.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Piccadilly%20Circus%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j1</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Bright%20lights%20of%20Piccadilly%20Circus%20W1%20-%20geograph.org.uk%20-%204260582.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1347,51.51,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Regent Street (anges)</name>
+      <description><![CDATA[<b>J1 · 16h45</b> — Illuminations : Chinatown, Piccadilly, Regent Street, Carnaby<br>Les anges de Regent Street s’allument à la tombée de la nuit. Trottoirs bondés : poussette devant, un adulte derrière.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Regent%20Street%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j1</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Regent_Street_2011-04-25.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1404,51.5115,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Carnaby Street</name>
+      <description><![CDATA[<b>J1 · 16h45</b> — Illuminations : Chinatown, Piccadilly, Regent Street, Carnaby<br>Les anges de Regent Street s’allument à la tombée de la nuit. Trottoirs bondés : poussette devant, un adulte derrière.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Carnaby%20Street%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j1</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Carnaby%20London.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1389,51.5133,0</coordinates></Point>
+    </Placemark>
+  </Folder>
+</Document>
+</kml>

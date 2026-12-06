@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>J2 · Mar 15 — La Tamise &amp; la City</name>
+  <description>Carnet de voyage — Londres en famille, 14–16 décembre 2026. Photos : Wikimedia Commons (licences CC).</description>
+  <Style id="style-j2">
+    <IconStyle><color>ff5f3a1e</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+    <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Folder>
+    <name>J2 · Mar 15 — La Tamise &amp; la City</name>
+    <Placemark>
+      <name>Arrêt Tavistock Square (bus 91)</name>
+      <description><![CDATA[<b>J2 · 09h30</b> — Bus 91 jusqu’à Trafalgar → Embankment Pier<br>Tavistock Square → Trafalgar Square, puis 5 min à pied jusqu’au ponton.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Tavistock%20Square%2C%20London%20WC1H">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j2</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Tavistock_Square_Gardens%2C_Bloomsbury_-_geograph.org.uk_-_5212603.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1286,51.5246,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Trafalgar Square</name>
+      <description><![CDATA[<b>J2 · 09h30</b> — Bus 91 jusqu’à Trafalgar → Embankment Pier<br>Tavistock Square → Trafalgar Square, puis 5 min à pied jusqu’au ponton.<br><b>J2 · 17h30</b> — Retour panoramique ou dîner sur place<br>Bus 15 de Tower Hill / Monument → Trafalgar (étage du haut !), puis bus 91 vers l’hôtel.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Trafalgar%20Square%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j2</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20the%20fountains%20and%20Nelson's%20Column%2C%20Trafalgar%20Square%20-%20geograph.org.uk%20-%202253423.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1281,51.508,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Embankment Pier</name>
+      <description><![CDATA[<b>J2 · 09h30</b> — Bus 91 jusqu’à Trafalgar → Embankment Pier<br>Tavistock Square → Trafalgar Square, puis 5 min à pied jusqu’au ponton.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Embankment%20Pier%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j2</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Victoria_Embankment%2C_London_-_geograph.org.uk_-_1598692.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1225,51.5072,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Bankside Pier</name>
+      <description><![CDATA[<b>J2 · 10h30</b> — Uber Boat : Embankment → Bankside<br>Éviter les pontons de Westminster et de London Bridge City (accès difficile en poussette). Moins de 5 ans gratuit.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Bankside%20Pier%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j2</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Monsoon_Clipper.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.0991,51.5079,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Shakespeare’s Globe</name>
+      <description><![CDATA[<b>J2 · 11h15</b> — Bankside (devant le Globe) → Borough Market<br>Arriver avant le pic de 12h15.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Shakespeare&#39;s%20Globe%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j2</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Shakespeare's%20Globe%20at%20night%20from%20Bankside%20Pier%2C%20Southwark%20London%20England.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.0972,51.5081,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Borough Market</name>
+      <description><![CDATA[<b>J2 · 11h15</b> — Bankside (devant le Globe) → Borough Market<br>Arriver avant le pic de 12h15.<br><b>J2 · 11h45</b> — Déjeuner tôt &amp; temps calme<br>On mange avant la foule, puis balade lente pour lancer la sieste poussette.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Borough%20Market%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j2</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/London_2018_March_IMG_0663.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.091,51.5055,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>London Bridge</name>
+      <description><![CDATA[<b>J2 · 13h15</b> — London Bridge → Leadenhall Market → The Garden at 120<br>Garden at 120 : gratuit, avec ascenseur et contrôle de sécurité. Horizon 22 seulement si billets réservés.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=London%20Bridge%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j2</styleUrl>
+      <Point><coordinates>-0.0877,51.5079,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Leadenhall Market</name>
+      <description><![CDATA[<b>J2 · 13h15</b> — London Bridge → Leadenhall Market → The Garden at 120<br>Garden at 120 : gratuit, avec ascenseur et contrôle de sécurité. Horizon 22 seulement si billets réservés.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Leadenhall%20Market%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j2</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Leadenhall_Market_In_London_-_Feb_2006_rotated.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.0835,51.5128,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>The Garden at 120</name>
+      <description><![CDATA[<b>J2 · 13h15</b> — London Bridge → Leadenhall Market → The Garden at 120<br>Garden at 120 : gratuit, avec ascenseur et contrôle de sécurité. Horizon 22 seulement si billets réservés.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=The%20Garden%20at%20120%2C%20120%20Fenchurch%20Street%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j2</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/The%20Garden%20at%20120%20Fenchurch%20Street.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.0814,51.5118,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Tour de Londres</name>
+      <description><![CDATA[<b>J2 · 14h45</b> — Tour de Londres (extérieur) → Tower Bridge<br>Traversée du pont à pied. Passerelles vitrées en option (payantes).<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Tower%20of%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j2</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Tower_of_London_from_the_Shard_(8515883950).jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.0759,51.5081,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Tower Bridge</name>
+      <description><![CDATA[<b>J2 · 14h45</b> — Tour de Londres (extérieur) → Tower Bridge<br>Traversée du pont à pied. Passerelles vitrées en option (payantes).<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Tower%20Bridge%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j2</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Tower%20Bridge%20from%20London%20City%20Hall%202015.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.0754,51.5055,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Winter by the River</name>
+      <description><![CDATA[<b>J2 · 16h00</b> — Winter by the River &amp; Hay’s Galleria<br>Tower Bridge s’illumine : le meilleur moment photo de la journée.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Winter%20by%20the%20River%2C%20London%20Bridge%20City">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j2</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/More%20London%20Riverside%20-%2028096431259.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.081,51.505,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Côte Brasserie Hay’s Galleria</name>
+      <description><![CDATA[<b>J2 · 16h00</b> — Winter by the River &amp; Hay’s Galleria<br>Tower Bridge s’illumine : le meilleur moment photo de la journée.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=C%C3%B4te%20Brasserie%20Hay&#39;s%20Galleria%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j2</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Hay's_Galleria_-_September_2007.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.0836,51.5056,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Tower Hill (bus 15)</name>
+      <description><![CDATA[<b>J2 · 17h30</b> — Retour panoramique ou dîner sur place<br>Bus 15 de Tower Hill / Monument → Trafalgar (étage du haut !), puis bus 91 vers l’hôtel.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Tower%20Hill%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j2</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/LTZ1423-15-20240430-193650.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.0766,51.5098,0</coordinates></Point>
+    </Placemark>
+  </Folder>
+</Document>
+</kml>

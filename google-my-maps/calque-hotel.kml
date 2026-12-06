@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Hôtel</name>
+  <description>Carnet de voyage — Londres en famille, 14–16 décembre 2026. Photos : Wikimedia Commons (licences CC).</description>
+  <Style id="style-hotel">
+    <IconStyle><color>ff9a1b6a</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+    <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Folder>
+    <name>Hôtel</name>
+    <Placemark>
+      <name>Mentone Hotel</name>
+      <description><![CDATA[54-56 Cartwright Gardens, Bloomsbury, London WC1H 9EL<br>Consigne bagages à l’arrivée (J1) et au départ (J3).<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Mentone%20Hotel%2C%2054-56%20Cartwright%20Gardens%2C%20London%20WC1H%209EL">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-hotel</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Cartwright_Gardens%2C_Bloomsbury_-_panoramio.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1256,51.5264,0</coordinates></Point>
+    </Placemark>
+  </Folder>
+</Document>
+</kml>

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Restos &amp; goûters</name>
+  <description>Carnet de voyage — Londres en famille, 14–16 décembre 2026. Photos : Wikimedia Commons (licences CC).</description>
+  <Style id="style-restos">
+    <IconStyle><color>ff0051e6</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+    <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Folder>
+    <name>Restos &amp; goûters</name>
+    <Placemark>
+      <name>Southbank Winter Market</name>
+      <description><![CDATA[<b>J1 · Midi</b> — Sans réservation<br>Chalets de street-food au bord de la Tamise.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Southbank%20Centre%20Winter%20Market%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-restos</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Southbank_Centre_aerial_photo.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1177,51.5061,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Seven Dials Market (KERB)</name>
+      <description><![CDATA[<b>J1 · Soir</b> — Sans réservation<br>Halle couverte, ascenseur : chacun choisit son stand.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Seven%20Dials%20Market%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-restos</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Seven%20Dials%20Sundial%20-%20geograph.org.uk%20-%206363472.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1263,51.5137,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Borough Market</name>
+      <description><![CDATA[<b>J2 · Midi</b> — Sans réservation<br>Y aller avant 12h00.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Borough%20Market%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-restos</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/London_2018_March_IMG_0663.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.091,51.5055,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Côte Brasserie Hay’s Galleria</name>
+      <description><![CDATA[<b>J2 · Soir</b> — Réservation facile<br>Vue sur la Tamise, brasserie française.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=C%C3%B4te%20Brasserie%20Hay&#39;s%20Galleria%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-restos</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Hay's_Galleria_-_September_2007.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.0836,51.5056,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Camden Market Street Food</name>
+      <description><![CDATA[<b>J3 · Midi</b> — Sans réservation<br>Énorme choix, idéal pour les goûts de chacun.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Camden%20Market%20food%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-restos</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Food%20stalls%20at%20Camden%20Lock%20Market%20-%20geograph.org.uk%20-%207688573.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.146,51.5413,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Honest Burgers Southbank</name>
+      <description><![CDATA[<b>J1 · Midi</b> — Sans réservation<br>Burgers simples, ça plaît à tout le monde.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Honest%20Burgers%20Southbank%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-restos</styleUrl>
+      <Point><coordinates>-0.1162,51.5063,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Royal Festival Hall</name>
+      <description><![CDATA[<b>J1 · Midi</b> — Sans réservation<br>Grand espace intérieur au chaud pour pique-niquer, avec toilettes.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Royal%20Festival%20Hall%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-restos</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Royal%20Festival%20Hall%202011.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1165,51.5056,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Dishoom Covent Garden</name>
+      <description><![CDATA[<b>J1 · Soir</b> — Réservation conseillée<br>Cuisine indienne façon café de Bombay. File d’attente longue sans réservation.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Dishoom%20Covent%20Garden%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-restos</styleUrl>
+      <Point><coordinates>-0.1269,51.5124,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Flat Iron Covent Garden</name>
+      <description><![CDATA[<b>J1 · Soir</b> — Sans réservation<br>Steaks à prix doux, service rapide.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Flat%20Iron%20Covent%20Garden%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-restos</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Flat%20Iron%20Steak%20-%20Flat%20Iron%202026-02-24.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1233,51.511,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Nando’s Clink Street</name>
+      <description><![CDATA[<b>J2 · Midi</b> — Sans réservation<br>Valeur sûre avec des ados.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Nando&#39;s%20Clink%20Street%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-restos</styleUrl>
+      <Point><coordinates>-0.0929,51.507,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Pizza Pilgrims London Bridge</name>
+      <description><![CDATA[<b>J2 · Midi</b> — Réservation possible<br>Pizzas napolitaines, ambiance détendue.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Pizza%20Pilgrims%20London%20Bridge">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-restos</styleUrl>
+      <Point><coordinates>-0.0866,51.5047,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>The Marquis Cornwallis</name>
+      <description><![CDATA[<b>J2 · Soir</b> — Réservation conseillée<br>Pub à 5 min de l’hôtel.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=The%20Marquis%20Cornwallis%2C%20Bloomsbury%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-restos</styleUrl>
+      <Point><coordinates>-0.1246,51.5245,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>The Lamb</name>
+      <description><![CDATA[<b>J2 · Soir</b> — Réservation conseillée<br>Pub historique de Lamb’s Conduit Street, près de l’hôtel.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=The%20Lamb%2C%20Lamb&#39;s%20Conduit%20Street%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-restos</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Lamb%20pub%2C%20Lamb's%20Conduit%20Street%2C%20Bloomsbury%2008.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1189,51.5229,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>The Cheese Bar (Camden Stables)</name>
+      <description><![CDATA[<b>J3 · Midi</b> — Réservation conseillée<br>Tout au fromage, petite salle.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=The%20Cheese%20Bar%20Camden%20Stables%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-restos</styleUrl>
+      <Point><coordinates>-0.1474,51.542,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>The Lighterman</name>
+      <description><![CDATA[<b>J3 · Midi</b> — Réservation possible<br>Spacieux, facile en poussette.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=The%20Lighterman%2C%20Granary%20Square%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-restos</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Lighterman%2C%20King's%20Cross%2C%20N1.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1249,51.5358,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Ben’s Cookies Covent Garden</name>
+      <description><![CDATA[<b>J1 · Goûter</b> — Sans réservation<br>Goûter ados : cookies tièdes.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Ben&#39;s%20Cookies%20Covent%20Garden%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-restos</styleUrl>
+      <Point><coordinates>-0.1225,51.5119,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Crumbs &amp; Doilies (Carnaby)</name>
+      <description><![CDATA[<b>J1 · Goûter</b> — Sans réservation<br>Goûter ados : cupcakes.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Crumbs%20%26%20Doilies%2C%20Carnaby%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-restos</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Kingly%20Court.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1394,51.5126,0</coordinates></Point>
+    </Placemark>
+  </Folder>
+</Document>
+</kml>

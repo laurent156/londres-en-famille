@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>J3 · Mer 16 — Camden &amp; King’s Cross</name>
+  <description>Carnet de voyage — Londres en famille, 14–16 décembre 2026. Photos : Wikimedia Commons (licences CC).</description>
+  <Style id="style-j3">
+    <IconStyle><color>ff32431b</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+    <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Folder>
+    <name>J3 · Mer 16 — Camden &amp; King’s Cross</name>
+    <Placemark>
+      <name>Warren Street (bus 24)</name>
+      <description><![CDATA[<b>J3 · 09h30</b> — Bus 24 vers Camden Town<br>De Warren Street jusqu’à Camden Town / Camden Market.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Warren%20Street%20Station%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j3</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/(GBR-London)_Transport_UK_London_Bus_LT620_LTZ1620_24_2025-06-13.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1384,51.5246,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Camden High Street &amp; Cyberdog</name>
+      <description><![CDATA[<b>J3 · 10h00</b> — Camden High Street, Cyberdog, Camden Lock &amp; Stables<br>Avant la foule. Cyberdog : musique forte et lumières, à voir selon l’humeur du petit.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Camden%20High%20Street%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j3</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Camden_markets_entrance.JPG?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1426,51.539,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Camden Lock &amp; Stables Market</name>
+      <description><![CDATA[<b>J3 · 10h00</b> — Camden High Street, Cyberdog, Camden Lock &amp; Stables<br>Avant la foule. Cyberdog : musique forte et lumières, à voir selon l’humeur du petit.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Camden%20Market%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j3</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Camden_Lock_London.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1466,51.5416,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Camden Market Street Food</name>
+      <description><![CDATA[<b>J3 · 11h45</b> — Déjeuner à Camden ou bascule vers King’s Cross<br>Si la foule monte, on mange à King’s Cross.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Camden%20Market%20food%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j3</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Food%20stalls%20at%20Camden%20Lock%20Market%20-%20geograph.org.uk%20-%207688573.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.146,51.5413,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Regent’s Canal</name>
+      <description><![CDATA[<b>J3 · 13h00</b> — Regent’s Canal → Granary Square / Coal Drops Yard<br>Photo rapide à la Voie 9¾ seulement si peu d’attente.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Regent&#39;s%20Canal%2C%20Camden%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j3</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Regent's%20Canal%20at%20Kings%20Cross%20-%20geograph.org.uk%20-%208033006.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.135,51.537,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Granary Square / Coal Drops Yard</name>
+      <description><![CDATA[<b>J3 · 13h00</b> — Regent’s Canal → Granary Square / Coal Drops Yard<br>Photo rapide à la Voie 9¾ seulement si peu d’attente.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Coal%20Drops%20Yard%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j3</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Coal_Drops_Yard_0606.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1258,51.5364,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Voie 9¾ (King’s Cross)</name>
+      <description><![CDATA[<b>J3 · 13h00</b> — Regent’s Canal → Granary Square / Coal Drops Yard<br>Photo rapide à la Voie 9¾ seulement si peu d’attente.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Platform%209%203%2F4%2C%20King&#39;s%20Cross%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j3</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Platform934%20in%202013.JPG?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.124,51.532,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>St Pancras International</name>
+      <description><![CDATA[<b>J3 · 15h30</b> — Arrivée St Pancras International<br>Présence pour les contrôles Eurostar à 15h49. Départ 17h04, arrivée à Bruxelles-Midi à 20h05.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=St%20Pancras%20International%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <styleUrl>#style-j3</styleUrl>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/St_Pancras_Railway_Station_2012-06-23.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.1263,51.532,0</coordinates></Point>
+    </Placemark>
+  </Folder>
+</Document>
+</kml>
