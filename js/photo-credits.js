@@ -234,6 +234,12 @@ window.PHOTO_CREDITS = Object.freeze({
   "source": "https://commons.wikimedia.org/wiki/File:Kingly_Court.jpg",
   "file": "Kingly Court.jpg"
  },
+ "horizon-22": {
+  "author": "sebastiandoe5",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:22_Bishopsgate_Viewing_Gallery.jpg",
+  "file": "22 Bishopsgate Viewing Gallery.jpg"
+ },
  "flat-iron": {
   "author": "Andy Li",
   "license": "CC0",

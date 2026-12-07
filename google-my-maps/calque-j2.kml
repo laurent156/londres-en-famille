@@ -53,23 +53,23 @@
     </Placemark>
     <Placemark>
       <name>London Bridge</name>
-      <description><![CDATA[<b>J2 · 13h15</b> — London Bridge → Leadenhall Market → The Garden at 120<br>Garden at 120 : gratuit, avec ascenseur et contrôle de sécurité. Horizon 22 seulement si billets réservés.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=London%20Bridge%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <description><![CDATA[<b>J2 · 13h00</b> — London Bridge → Leadenhall Market<br>Traversée du pont à pied, puis les halles victoriennes. Compter 20 min jusqu’à Horizon 22.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=London%20Bridge%2C%20London">Itinéraire Google Maps</a>]]></description>
       <styleUrl>#style-j2</styleUrl>
       <Point><coordinates>-0.0877,51.5079,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>Leadenhall Market</name>
-      <description><![CDATA[<b>J2 · 13h15</b> — London Bridge → Leadenhall Market → The Garden at 120<br>Garden at 120 : gratuit, avec ascenseur et contrôle de sécurité. Horizon 22 seulement si billets réservés.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Leadenhall%20Market%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <description><![CDATA[<b>J2 · 13h00</b> — London Bridge → Leadenhall Market<br>Traversée du pont à pied, puis les halles victoriennes. Compter 20 min jusqu’à Horizon 22.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Leadenhall%20Market%2C%20London">Itinéraire Google Maps</a>]]></description>
       <styleUrl>#style-j2</styleUrl>
       <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/Leadenhall_Market_In_London_-_Feb_2006_rotated.jpg?width=800</value></Data></ExtendedData>
       <Point><coordinates>-0.0835,51.5128,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <name>The Garden at 120</name>
-      <description><![CDATA[<b>J2 · 13h15</b> — London Bridge → Leadenhall Market → The Garden at 120<br>Garden at 120 : gratuit, avec ascenseur et contrôle de sécurité. Horizon 22 seulement si billets réservés.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=The%20Garden%20at%20120%2C%20120%20Fenchurch%20Street%2C%20London">Itinéraire Google Maps</a>]]></description>
+      <name>Horizon 22</name>
+      <description><![CDATA[<b>J2 · 13h30</b> — Horizon 22 — billets réservés<br>Arrivée entre 13h30 et 13h45 (créneau strict). Billets dans le mail du 7 déc. : montrer le QR à l’entrée. Contrôle de sécurité, ascenseur au 58e étage.<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Horizon%2022%2C%2022%20Bishopsgate%2C%20London%20EC2N%204BQ">Itinéraire Google Maps</a>]]></description>
       <styleUrl>#style-j2</styleUrl>
-      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/The%20Garden%20at%20120%20Fenchurch%20Street.jpg?width=800</value></Data></ExtendedData>
-      <Point><coordinates>-0.0814,51.5118,0</coordinates></Point>
+      <ExtendedData><Data name="gx_media_links"><value>https://commons.wikimedia.org/wiki/Special:FilePath/22%20Bishopsgate%20Viewing%20Gallery.jpg?width=800</value></Data></ExtendedData>
+      <Point><coordinates>-0.0829,51.5146,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>Tour de Londres</name>

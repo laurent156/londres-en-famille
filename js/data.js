@@ -35,6 +35,7 @@
     londonBridge: place('London Bridge', 51.5079, -0.0877, 'visite'),
     leadenhall: place('Leadenhall Market', 51.5128, -0.0835, 'visite'),
     garden120: place('The Garden at 120', 51.5118, -0.0814, 'visite', 'The Garden at 120, 120 Fenchurch Street, London'),
+    horizon22: place('Horizon 22', 51.5146, -0.0829, 'visite', 'Horizon 22, 22 Bishopsgate, London EC2N 4BQ'),
     tower: place('Tour de Londres', 51.5081, -0.0759, 'visite', 'Tower of London'),
     towerBridge: place('Tower Bridge', 51.5055, -0.0754, 'visite'),
     winterRiver: place('Winter by the River', 51.5050, -0.0810, 'visite', 'Winter by the River, London Bridge City'),
@@ -106,7 +107,8 @@
         { time: '10h30', title: 'Uber Boat : Embankment → Bankside', transport: ['Uber Boat'], note: 'Éviter les pontons de Westminster et de London Bridge City (accès difficile en poussette). Moins de 5 ans gratuit.', place: 'banksidePier', places: ['banksidePier'], photo: 'thames-clippers' },
         { time: '11h15', title: 'Bankside (devant le Globe) → Borough Market', transport: ['Marche'], note: 'Arriver avant le pic de 12h15.', place: 'boroughMarket', places: ['globe', 'boroughMarket'], photo: 'globe' },
         { time: '11h45', title: 'Déjeuner tôt & temps calme', transport: ['Marche'], note: 'On mange avant la foule, puis balade lente pour lancer la sieste poussette.', place: 'boroughMarket', places: ['boroughMarket'], photo: 'borough-market' },
-        { time: '13h15', title: 'London Bridge → Leadenhall Market → The Garden at 120', transport: ['Marche'], note: 'Garden at 120 : gratuit, avec ascenseur et contrôle de sécurité. Horizon 22 seulement si billets réservés.', place: 'garden120', places: ['londonBridge', 'leadenhall', 'garden120'], photo: 'leadenhall' },
+        { time: '13h00', title: 'London Bridge → Leadenhall Market', transport: ['Marche'], note: 'Traversée du pont à pied, puis les halles victoriennes. Compter 20 min jusqu’à Horizon 22.', place: 'leadenhall', places: ['londonBridge', 'leadenhall'], photo: 'leadenhall' },
+        { time: '13h30', title: 'Horizon 22 — billets réservés', transport: ['Marche'], note: 'Arrivée entre 13h30 et 13h45 (créneau strict). Billets dans le mail du 7 déc. : montrer le QR à l’entrée. Contrôle de sécurité, ascenseur au 58e étage.', place: 'horizon22', places: ['horizon22'], photo: 'horizon-22' },
         { time: '14h45', title: 'Tour de Londres (extérieur) → Tower Bridge', transport: ['Marche'], note: 'Traversée du pont à pied. Passerelles vitrées en option (payantes).', place: 'towerBridge', places: ['tower', 'towerBridge'], photo: 'tower-of-london' },
         { time: '16h00', title: 'Winter by the River & Hay’s Galleria', transport: ['Marche'], note: 'Tower Bridge s’illumine : le meilleur moment photo de la journée.', place: 'cote', places: ['winterRiver', 'cote'], photo: 'hays-galleria' },
         { time: '17h30', title: 'Retour panoramique ou dîner sur place', transport: ['Bus 15', 'Bus 91'], note: 'Bus 15 de Tower Hill / Monument → Trafalgar (étage du haut !), puis bus 91 vers l’hôtel.', place: 'towerHill', places: ['towerHill', 'trafalgar', 'hotel'], photo: 'bus-15' }

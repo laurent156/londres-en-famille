@@ -1,13 +1,13 @@
 /* Service worker — le carnet, ses photos et Leaflet sont mis en cache pour fonctionner hors-ligne.
    Après une modification du contenu, incrémenter CACHE_VERSION pour forcer la mise à jour. */
-const CACHE_VERSION = 'londres-v14';
+const CACHE_VERSION = 'londres-v15';
 const TILE_CACHE = 'londres-tiles-v2';
 const MAX_TILES = 1500; // ~25 Mo maximum de fond de carte gardé en mémoire
 
 const PHOTOS = [
   'big-ben', 'borough-market', 'british-museum', 'buckingham', 'bus-15', 'bus-24', 'camden-food',
   'camden-lock', 'camden-market', 'carnaby-street', 'cartwright-gardens', 'chinatown',
-  'coal-drops-yard', 'covent-garden', 'crumbs-doilies', 'embankment', 'eurostar', 'flat-iron',
+  'coal-drops-yard', 'covent-garden', 'crumbs-doilies', 'embankment', 'eurostar', 'flat-iron', 'horizon-22',
   'garden-120', 'globe', 'hays-galleria', 'leadenhall', 'lighterman', 'neals-yard',
   'piccadilly-circus', 'platform-934', 'regent-street', 'regents-canal', 'royal-festival-hall',
   'seven-dials', 'southbank', 'st-james-park', 'st-pancras', 'tavistock-square', 'thames-clippers',

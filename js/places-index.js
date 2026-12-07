@@ -38,6 +38,7 @@
     piccadilly: 'piccadilly-circus',
     carnaby: 'carnaby-street',
     garden120: 'garden-120',
+    horizon22: 'horizon-22',
     towerBridge: 'tower-bridge',
     winterRiver: 'winter-river',
     regentsCanal: 'regents-canal',
