@@ -32,7 +32,6 @@
   --shadow: 0 1px 2px rgba(23, 25, 26, .04), 0 10px 30px -14px rgba(23, 25, 26, .22);
   --shadow-lg: 0 20px 40px -18px rgba(23, 25, 26, .45);
   --gutter: 16px;
-  --topbar-h: 68px;
   --tabbar-h: 64px;
   --safe-top: env(safe-area-inset-top, 0px);
   --safe-bottom: env(safe-area-inset-bottom, 0px);
@@ -53,7 +52,7 @@ h1, h2, h3, h4, p { margin: 0; }
 h1, h2, h3, h4 { font-weight: 600; letter-spacing: -.02em; }
 a { color: inherit; }
 button { font: inherit; color: inherit; }
-.ico, .tab svg, .avatar svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.ico, .tab svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .muted { color: var(--muted); font-size: 14px; }
@@ -69,26 +68,6 @@ button { font: inherit; color: inherit; }
   mask-image: linear-gradient(#000 88%, transparent);
 }
 body[data-view="carte"] .cover { display: none; }
-body:not([data-view="carte"]) .topbar { height: var(--topbar-h); padding-top: 0; }
-
-/* ---------- En-tête ---------- */
-.topbar {
-  display: flex; align-items: center; justify-content: space-between; gap: 12px;
-  height: calc(var(--safe-top) + var(--topbar-h));
-  padding: var(--safe-top) var(--gutter) 0;
-  max-width: 640px; margin: 0 auto;
-}
-.topbar__id { display: flex; align-items: center; gap: 12px; min-width: 0; }
-.avatar {
-  width: 46px; height: 46px; border-radius: 50%; flex: none;
-  display: grid; place-items: center;
-  background: linear-gradient(140deg, var(--fir-2), var(--fir)); color: var(--accent);
-  box-shadow: 0 0 0 3px var(--surface), var(--shadow);
-}
-.avatar svg { width: 24px; height: 24px; }
-.topbar__hello { font-size: 13px; color: var(--muted); }
-.topbar__title { font-size: 19px; line-height: 1.15; white-space: nowrap; }
-.topbar__actions { display: flex; gap: 8px; }
 
 /* ---------- Boutons ---------- */
 .round {
@@ -270,7 +249,7 @@ body:not([data-view="carte"]) .topbar { height: var(--topbar-h); padding-top: 0;
 body[data-view="carte"] .view { padding: 0; max-width: none; }
 .map-screen {
   position: fixed; left: 0; right: 0;
-  top: calc(var(--safe-top) + var(--topbar-h));
+  top: var(--safe-top);
   bottom: calc(var(--tabbar-h) + var(--safe-bottom));
   overflow: hidden; background: #E9E5DC;
   border-radius: var(--r-card) var(--r-card) 0 0;
