@@ -1,6 +1,6 @@
 /* Service worker — le carnet, ses photos et Leaflet sont mis en cache pour fonctionner hors-ligne.
    Après une modification du contenu, incrémenter CACHE_VERSION pour forcer la mise à jour. */
-const CACHE_VERSION = 'londres-v15';
+const CACHE_VERSION = 'londres-v16';
 const TILE_CACHE = 'londres-tiles-v2';
 const MAX_TILES = 1500; // ~25 Mo maximum de fond de carte gardé en mémoire
 
@@ -32,6 +32,7 @@ const APP_SHELL = [
   './js/app.js',
   './manifest.webmanifest',
   './icons/icon.svg',
+  './icons/couverture.jpg',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/apple-touch-icon.png',

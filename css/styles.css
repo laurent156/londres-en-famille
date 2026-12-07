@@ -60,6 +60,17 @@ button { font: inherit; color: inherit; }
 .eyebrow { font-size: 14px; color: var(--muted); }
 .empty { padding: 28px; text-align: center; color: var(--muted); }
 
+/* ---------- Couverture (masquée sur la carte, qui occupe tout l'écran) ---------- */
+.cover { max-width: 640px; margin: 0 auto; padding-top: var(--safe-top); }
+.cover img {
+  display: block; width: 100%; height: auto;
+  mix-blend-mode: multiply; /* fond crème fondu dans --bg */
+  -webkit-mask-image: linear-gradient(#000 88%, transparent);
+  mask-image: linear-gradient(#000 88%, transparent);
+}
+body[data-view="carte"] .cover { display: none; }
+body:not([data-view="carte"]) .topbar { height: var(--topbar-h); padding-top: 0; }
+
 /* ---------- En-tête ---------- */
 .topbar {
   display: flex; align-items: center; justify-content: space-between; gap: 12px;
